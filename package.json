@@ -1,0 +1,31 @@
+{
+  "name": "mymango-orchard-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c green,blue \"npm:dev --workspace server\" \"npm:dev --workspace client\"",
+    "dev:client": "npm run dev --workspace client",
+    "dev:server": "npm run dev --workspace server",
+    "build": "npm run build --workspace client",
+    "lint": "eslint .",
+    "format": "prettier --write \"client/**/*.{js,jsx,css,html,json}\" \"server/**/*.js\" \"*.{js,json,md}\"",
+    "format:check": "prettier --check \"client/**/*.{js,jsx,css,html,json}\" \"server/**/*.js\" \"*.{js,json,md}\""
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "prettier": "^3.6.2"
+  },
+  "allowScripts": {
+    "bcrypt@6.0.0": true
+  }
+}

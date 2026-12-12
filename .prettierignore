@@ -1,0 +1,10 @@
+node_modules/
+client/dist/
+server/dist/
+package-lock.json
+API_DOCUMENTATION.md
+ARCHITECTURE.md
+DATABASE_SCHEMA.md
+PROJECT_REQUIREMENTS.md
+FUTURE_TASKS.md
+GMAIL_OAUTH_SETUP.md
